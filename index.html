@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIRST ELECTRONIC | ร้านอุปกรณ์อิเล็กทรอนิกส์</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">FIRST <span>ELECTRONIC</span></a>
+    <nav>
+      <a href="#home">หน้าแรก</a>
+      <a href="#products">สินค้า</a>
+      <a href="#contact">ติดต่อเรา</a>
+    </nav>
+    <button class="cart-button" onclick="showCart()">🛒 ตะกร้า <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">WELCOME TO FIRST ELECTRONIC</p>
+        <h1>อุปกรณ์ไอที<br><span>ครบจบในที่เดียว</span></h1>
+        <p class="hero-copy">เลือกอุปกรณ์อิเล็กทรอนิกส์ที่ใช่ สำหรับการเรียนและการทำงาน</p>
+        <a class="primary-button" href="#products">เลือกชมสินค้า</a>
+      </div>
+      <div class="hero-art" aria-label="ภาพประกอบอุปกรณ์อิเล็กทรอนิกส์">
+        <div class="device device-one">🎧</div>
+        <div class="device device-two">⌨️</div>
+        <div class="device device-three">🖱️</div>
+        <div class="glow"></div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR PRODUCTS</p>
+          <h2>สินค้าแนะนำ</h2>
+        </div>
+        <input id="search" type="search" placeholder="ค้นหาสินค้า..." oninput="renderProducts()">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">CONTACT US</p>
+      <h2>สนใจสินค้าติดต่อเรา</h2>
+      <p>FIRST ELECTRONIC — เว็บไซต์ร้านค้าออนไลน์ตัวอย่างสำหรับโครงงาน</p>
+      <p>อีเมล: first.electronic@example.com</p>
+    </section>
+  </main>
+
+  <footer>© 2026 FIRST ELECTRONIC. School project demo.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
